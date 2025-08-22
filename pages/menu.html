@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Green Step Chicken & Pizza</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🍕 Green Step</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="order.html" class="nav-link">Order</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="menu-header">
+        <div class="container">
+            <h1 class="page-title">Our Menu</h1>
+            <p class="page-subtitle">Delicious dishes made with fresh ingredients</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="menu-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="pizza">🍕 Pizza</button>
+                <button class="category-tab" data-category="rice">🍚 Rice Dishes</button>
+                <button class="category-tab" data-category="chicken">🍗 Chicken Wings</button>
+                <button class="category-tab" data-category="noodles">🍜 Noodles</button>
+                <button class="category-tab" data-category="drinks">🥤 Drinks</button>
+            </div>
+
+            <!-- Pizza Section -->
+            <div class="menu-section active" id="pizza">
+                <h2 class="category-title">🍕 Pizza</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="../images/food/pizza.jpg" alt="Pepperoni Pizza">
+                        <div class="menu-content">
+                            <h3>Pepperoni Pizza</h3>
+                            <p>Classic pepperoni with melted mozzarella cheese</p>
+                            <span class="price">₵45</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/pizza.jpg" alt="Margherita Pizza">
+                        <div class="menu-content">
+                            <h3>Margherita Pizza</h3>
+                            <p>Fresh tomatoes, mozzarella, and basil</p>
+                            <span class="price">₵40</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/pizza.jpg" alt="Chicken Pizza">
+                        <div class="menu-content">
+                            <h3>Chicken Pizza</h3>
+                            <p>Grilled chicken with vegetables</p>
+                            <span class="price">₵50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/pizza.jpg" alt="Supreme Pizza">
+                        <div class="menu-content">
+                            <h3>Supreme Pizza</h3>
+                            <p>Loaded with all your favorite toppings</p>
+                            <span class="price">₵55</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rice Dishes Section -->
+            <div class="menu-section" id="rice">
+                <h2 class="category-title">🍚 Rice Dishes</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="../images/food/rice.jpg" alt="Jollof Rice">
+                        <div class="menu-content">
+                            <h3>Jollof Rice</h3>
+                            <p>Traditional Ghanaian jollof rice with chicken</p>
+                            <span class="price">₵25</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/rice.jpg" alt="Fried Rice">
+                        <div class="menu-content">
+                            <h3>Fried Rice</h3>
+                            <p>Chinese-style fried rice with vegetables</p>
+                            <span class="price">₵20</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/rice.jpg" alt="Waakye">
+                        <div class="menu-content">
+                            <h3>Waakye</h3>
+                            <p>Rice and beans with stew and meat</p>
+                            <span class="price">₵18</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/rice.jpg" alt="Plain Rice">
+                        <div class="menu-content">
+                            <h3>Plain Rice</h3>
+                            <p>Steamed white rice with stew</p>
+                            <span class="price">₵15</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chicken Wings Section -->
+            <div class="menu-section" id="chicken">
+                <h2 class="category-title">🍗 Chicken Wings</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="../images/food/chicken-wings.jpg" alt="Spicy Wings">
+                        <div class="menu-content">
+                            <h3>Spicy Wings</h3>
+                            <p>Hot and spicy chicken wings</p>
+                            <span class="price">₵35</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/chicken-wings.jpg" alt="BBQ Wings">
+                        <div class="menu-content">
+                            <h3>BBQ Wings</h3>
+                            <p>Sweet and tangy BBQ sauce</p>
+                            <span class="price">₵35</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/chicken-wings.jpg" alt="Honey Wings">
+                        <div class="menu-content">
+                            <h3>Honey Wings</h3>
+                            <p>Sweet honey glazed wings</p>
+                            <span class="price">₵35</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/chicken-wings.jpg" alt="Plain Wings">
+                        <div class="menu-content">
+                            <h3>Plain Wings</h3>
+                            <p>Simple grilled chicken wings</p>
+                            <span class="price">₵30</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Noodles Section -->
+            <div class="menu-section" id="noodles">
+                <h2 class="category-title">🍜 Noodles</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="../images/food/noodles.jpg" alt="Chicken Noodles">
+                        <div class="menu-content">
+                            <h3>Chicken Noodles</h3>
+                            <p>Stir-fried noodles with chicken</p>
+                            <span class="price">₵25</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/noodles.jpg" alt="Beef Noodles">
+                        <div class="menu-content">
+                            <h3>Beef Noodles</h3>
+                            <p>Noodles with tender beef strips</p>
+                            <span class="price">₵28</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/noodles.jpg" alt="Vegetable Noodles">
+                        <div class="menu-content">
+                            <h3>Vegetable Noodles</h3>
+                            <p>Fresh vegetables with noodles</p>
+                            <span class="price">₵20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks Section -->
+            <div class="menu-section" id="drinks">
+                <h2 class="category-title">🥤 Drinks</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="../images/food/drinks.jpg" alt="Soft Drinks">
+                        <div class="menu-content">
+                            <h3>Soft Drinks</h3>
+                            <p>Coca Cola, Fanta, Sprite</p>
+                            <span class="price">₵5</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/drinks.jpg" alt="Water">
+                        <div class="menu-content">
+                            <h3>Bottled Water</h3>
+                            <p>Pure drinking water</p>
+                            <span class="price">₵2</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="../images/food/drinks.jpg" alt="Juice">
+                        <div class="menu-content">
+                            <h3>Fresh Juice</h3>
+                            <p>Orange, Pineapple, Mango</p>
+                            <span class="price">₵8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order CTA -->
+    <section class="order-cta">
+        <div class="container">
+            <h2>Ready to Order?</h2>
+            <p>Get your favorite dishes delivered to your doorstep</p>
+            <div class="cta-buttons">
+                <a href="order.html" class="btn btn-primary">Order Now</a>
+                <a href="https://wa.me/233598134638" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Order
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍕 Green Step</h3>
+                    <p>Your favorite food joint in Sunyani Fiapre</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/233598134638"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 0598134638</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Sunyani Fiapre</p>
+                    <p><i class="fas fa-clock"></i> Open Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Green Step Chicken & Pizza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+

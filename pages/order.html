@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Green Step Chicken & Pizza</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🍕 Green Step</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="order.html" class="nav-link active">Order</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Order Header -->
+    <section class="order-header">
+        <div class="container">
+            <h1 class="page-title">Place Your Order</h1>
+            <p class="page-subtitle">Choose your preferred ordering method</p>
+        </div>
+    </section>
+
+    <!-- Order Methods -->
+    <section class="order-methods">
+        <div class="container">
+            <div class="method-tabs">
+                <button class="method-tab active" data-method="form">📝 Order Form</button>
+                <button class="method-tab" data-method="whatsapp">💬 WhatsApp</button>
+            </div>
+
+            <!-- Order Form -->
+            <div class="order-section active" id="form">
+                <div class="order-form-container">
+                    <form class="order-form" action="process_order.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Delivery Address *</label>
+                            <textarea id="address" name="address" rows="3" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="items">Order Items *</label>
+                            <div class="menu-selection">
+                                <div class="menu-category">
+                                    <h4>🍕 Pizza</h4>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="pepperoni" name="items[]" value="Pepperoni Pizza - ₵45">
+                                        <label for="pepperoni">Pepperoni Pizza - ₵45</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="margherita" name="items[]" value="Margherita Pizza - ₵40">
+                                        <label for="margherita">Margherita Pizza - ₵40</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="chicken_pizza" name="items[]" value="Chicken Pizza - ₵50">
+                                        <label for="chicken_pizza">Chicken Pizza - ₵50</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                </div>
+
+                                <div class="menu-category">
+                                    <h4>🍚 Rice Dishes</h4>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="jollof" name="items[]" value="Jollof Rice - ₵25">
+                                        <label for="jollof">Jollof Rice - ₵25</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="fried_rice" name="items[]" value="Fried Rice - ₵20">
+                                        <label for="fried_rice">Fried Rice - ₵20</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                </div>
+
+                                <div class="menu-category">
+                                    <h4>🍗 Chicken Wings</h4>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="spicy_wings" name="items[]" value="Spicy Wings - ₵35">
+                                        <label for="spicy_wings">Spicy Wings - ₵35</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="bbq_wings" name="items[]" value="BBQ Wings - ₵35">
+                                        <label for="bbq_wings">BBQ Wings - ₵35</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                </div>
+
+                                <div class="menu-category">
+                                    <h4>🥤 Drinks</h4>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="soft_drinks" name="items[]" value="Soft Drinks - ₵5">
+                                        <label for="soft_drinks">Soft Drinks - ₵5</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                    <div class="item-option">
+                                        <input type="checkbox" id="water" name="items[]" value="Bottled Water - ₵2">
+                                        <label for="water">Bottled Water - ₵2</label>
+                                        <input type="number" name="quantities[]" min="0" max="10" value="0" class="quantity">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="special_instructions">Special Instructions</label>
+                            <textarea id="special_instructions" name="special_instructions" rows="3" placeholder="Any special requests or dietary requirements?"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="delivery_time">Preferred Delivery Time</label>
+                            <select id="delivery_time" name="delivery_time">
+                                <option value="asap">As Soon As Possible</option>
+                                <option value="30min">30 minutes</option>
+                                <option value="1hour">1 hour</option>
+                                <option value="2hours">2 hours</option>
+                            </select>
+                        </div>
+
+                        <div class="order-summary">
+                            <h3>Order Summary</h3>
+                            <div id="order-items"></div>
+                            <div class="total">
+                                <strong>Total: <span id="total-amount">₵0</span></strong>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Place Order</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- WhatsApp Order -->
+            <div class="order-section" id="whatsapp">
+                <div class="whatsapp-order">
+                    <div class="whatsapp-content">
+                        <i class="fab fa-whatsapp whatsapp-icon"></i>
+                        <h2>Order via WhatsApp</h2>
+                        <p>Send us your order directly on WhatsApp for quick and easy ordering!</p>
+                        <div class="whatsapp-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-clock"></i>
+                                <span>Quick Response</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-comments"></i>
+                                <span>Easy Communication</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Convenient</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/233598134638?text=Hi! I'd like to place an order from Green Step Chicken & Pizza. Can you help me?" class="btn btn-whatsapp btn-large">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </a>
+                        <p class="whatsapp-note">Click the button above to open WhatsApp with a pre-filled message</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍕 Green Step</h3>
+                    <p>Your favorite food joint in Sunyani Fiapre</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/233598134638"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 0598134638</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Sunyani Fiapre</p>
+                    <p><i class="fas fa-clock"></i> Open Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Green Step Chicken & Pizza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Green Step Chicken & Pizza</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🍕 Green Step</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="order.html" class="nav-link">Order</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="contact-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Get in touch with us for orders, inquiries, or just to say hello!</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p><a href="tel:0598134638">0598134638</a></p>
+                    <p>Call us for orders and inquiries</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Sunyani Fiapre</p>
+                    <p>Inside Frimps Oil Filling Station</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>8:00 AM - 10:00 PM</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/233598134638">Order on WhatsApp</a></p>
+                    <p>Quick and easy ordering</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map and Contact Form -->
+    <section class="map-contact">
+        <div class="container">
+            <div class="map-contact-grid">
+                <!-- Google Map -->
+                <div class="map-section">
+                    <h2>Find Us</h2>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.4!2d-2.3319!3d7.3389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMjAnMjAuMCJOIDLCsDE5JzU0LjgiVw!5e0!3m2!1sen!2sgh!4v1234567890"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="location-details">
+                        <h3>📍 Our Location</h3>
+                        <p><strong>Address:</strong> Sunyani Fiapre, Inside Frimps Oil Filling Station</p>
+                        <p><strong>Landmark:</strong> Near the main road, easily accessible</p>
+                        <p><strong>Delivery Area:</strong> Sunyani Fiapre and surrounding areas</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" action="process_contact.php" method="POST">
+                        <div class="form-group">
+                            <label for="contact_name">Full Name *</label>
+                            <input type="text" id="contact_name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact_email">Email Address</label>
+                            <input type="email" id="contact_email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact_phone">Phone Number *</label>
+                            <input type="tel" id="contact_phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact_subject">Subject</label>
+                            <select id="contact_subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="order">Order Inquiry</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="suggestion">Suggestion</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact_message">Message *</label>
+                            <textarea id="contact_message" name="message" rows="5" required placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="social-media">
+        <div class="container">
+            <h2 class="section-title">Follow Us on Social Media</h2>
+            <p class="section-subtitle">Stay updated with our latest offers, menu updates, and behind-the-scenes content</p>
+            <div class="social-grid">
+                <div class="social-card">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p>Follow us for daily updates and special offers</p>
+                    <a href="#" class="btn btn-social">Follow @gsfoodsg</a>
+                </div>
+                <div class="social-card">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>Check out our delicious food photos</p>
+                    <a href="#" class="btn btn-social">Follow @gsfoodsg</a>
+                </div>
+                <div class="social-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Quick ordering and customer support</p>
+                    <a href="https://wa.me/233598134638" class="btn btn-social">Chat with us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Information -->
+    <section class="delivery-info">
+        <div class="container">
+            <h2 class="section-title">Delivery Information</h2>
+            <div class="delivery-grid">
+                <div class="delivery-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Delivery Areas</h3>
+                    <ul>
+                        <li>Sunyani Fiapre</li>
+                        <li>Surrounding neighborhoods</li>
+                        <li>Within 5km radius</li>
+                    </ul>
+                </div>
+                <div class="delivery-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Delivery Times</h3>
+                    <ul>
+                        <li>30-45 minutes average</li>
+                        <li>Faster during off-peak hours</li>
+                        <li>Same day delivery guaranteed</li>
+                    </ul>
+                </div>
+                <div class="delivery-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Delivery Fees</h3>
+                    <ul>
+                        <li>Free delivery for orders above ₵50</li>
+                        <li>₵5 delivery fee for smaller orders</li>
+                        <li>No hidden charges</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What are your opening hours?</h3>
+                    <p>We're open daily from 8:00 AM to 10:00 PM, including weekends and holidays.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer delivery?</h3>
+                    <p>Yes! We offer delivery to Sunyani Fiapre and surrounding areas. Delivery takes 30-45 minutes on average.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept cash on delivery, mobile money (MTN, Vodafone, AirtelTigo), and bank transfers.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I place an order in advance?</h3>
+                    <p>Yes! You can place orders in advance by calling us or sending a WhatsApp message.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you have vegetarian options?</h3>
+                    <p>Yes, we offer several vegetarian options including vegetable pizza, vegetable noodles, and various rice dishes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is there a minimum order amount?</h3>
+                    <p>There's no minimum order amount, but orders above ₵50 qualify for free delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍕 Green Step</h3>
+                    <p>Your favorite food joint in Sunyani Fiapre</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/233598134638"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 0598134638</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Sunyani Fiapre</p>
+                    <p><i class="fas fa-clock"></i> Open Daily</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Green Step Chicken & Pizza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+
